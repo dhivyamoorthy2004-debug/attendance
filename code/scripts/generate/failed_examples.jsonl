@@ -1,0 +1,1 @@
+{"file": "./data/input/memories_to_store_long_term.md", "pass_index": 1, "error": "litellm.BadRequestError: OpenAIException - Invalid 'reasoning_effort' value: 'on'. Supported values: none, minimal, low, medium, high, xhigh.", "timestamp": "2026-04-14T21:15:24.412098+00:00"}

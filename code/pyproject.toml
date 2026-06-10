@@ -1,0 +1,63 @@
+[project]
+name = "personal-model-v1"
+version = "0.1.0"
+description = "Personal Assistant — AI chat app with FastAPI backend, React frontend, and FastMCP server"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    # Training scripts
+    "litellm>=1.83.9",
+    "python-dotenv>=1.0.0",
+]
+
+# ---------------------------------------------------------------------------
+#  Sub-project dependencies (install separately per folder)
+# ---------------------------------------------------------------------------
+# backend/   → pip install -r backend/requirements.txt
+# mcp_server/ → pip install -r mcp_server/requirements.txt
+# frontend/  → npm install  (inside frontend/)
+# ---------------------------------------------------------------------------
+
+[project.optional-dependencies]
+# Install dev tools:  uv sync --extra dev
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.4.0",
+]
+
+# ---------------------------------------------------------------------------
+#  How to use with uv
+# ---------------------------------------------------------------------------
+#
+#  First-time setup:
+#      uv sync                      # create .venv and install all deps
+#      uv sync --extra dev          # also install dev tools
+#
+#  Run the generator:
+#      uv run python scripts/generate/generate_train_sets_from_files.py
+#
+#  Pass arguments:
+#      uv run python scripts/generate/generate_train_sets_from_files.py \
+#          --files memories/memories_to_store_long_term.md \
+#          --num-examples 10 --passes 3 --parallel
+#
+#  Lint / format:
+#      uv run ruff check scripts/
+#      uv run ruff format scripts/
+#
+# ---------------------------------------------------------------------------
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["scripts"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore  = ["E501"]   # line-too-long handled by formatter

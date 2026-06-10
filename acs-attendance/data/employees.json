@@ -1,0 +1,132 @@
+{
+  "employees": [
+    {
+      "employee_id": "E100001",
+      "date_of_joining": "01-01-2021",
+      "full_name": "Ashok Kumar Sundar",
+      "job_title": "Director / CEO",
+      "phone_number": "9080885695",
+      "email_id": "ashok99933@gmail.com"
+    },
+    {
+      "employee_id": "E100002",
+      "date_of_joining": "01-01-2021",
+      "full_name": "Latha Egambaram",
+      "job_title": "Director",
+      "phone_number": "8610363992",
+      "email_id": null
+    },
+    {
+      "employee_id": "E100003",
+      "date_of_joining": "29-11-2021",
+      "full_name": "Gowtham Dhananjayan",
+      "job_title": "Senior Software Engineer",
+      "phone_number": "9444019800",
+      "email_id": "gowthamdhananjayan93@gmail.com"
+    },
+    {
+      "employee_id": "E100004",
+      "date_of_joining": "05-02-2022",
+      "full_name": "Suraj Rajan",
+      "job_title": "Senior Software Engineer",
+      "phone_number": "9600366460",
+      "email_id": "surajrajan.sm@gmail.com"
+    },
+    {
+      "employee_id": "E100005",
+      "date_of_joining": "11-07-2022",
+      "full_name": "Dinakaran Balamurugan",
+      "job_title": "Software Engineer",
+      "phone_number": "6369140825",
+      "email_id": "dinakaranbalamurgan@gmail.com"
+    },
+    {
+      "employee_id": "E100006",
+      "date_of_joining": "30-11-2022",
+      "full_name": "Balaji Ramadass",
+      "job_title": "Data Engineer",
+      "phone_number": "9080125083",
+      "email_id": "balajiramadoss.r@gmail.com"
+    },
+    {
+      "employee_id": "E100007",
+      "date_of_joining": "09-11-2023",
+      "full_name": "Iswarya Ravikumar",
+      "job_title": "Software Engineer",
+      "phone_number": "6374785733",
+      "email_id": "iswaryaravikumar1992@gmail.com"
+    },
+    {
+      "employee_id": "E100008",
+      "date_of_joining": "15-07-2024",
+      "full_name": "Kamali Selvaraj",
+      "job_title": "Software Engineer",
+      "phone_number": "8870775375",
+      "email_id": "Kamaliasr1999@gmail.com"
+    },
+    {
+      "employee_id": "E100009",
+      "date_of_joining": "16-06-2025",
+      "full_name": "Latha Varadharajan",
+      "job_title": "Software Engineer",
+      "phone_number": "8248294924",
+      "email_id": "vlathajan01@gmail.com"
+    },
+    {
+      "employee_id": "E100010",
+      "date_of_joining": "07-07-2025",
+      "full_name": "Ezhil V",
+      "job_title": "Software Analyst",
+      "phone_number": "9597997339",
+      "email_id": "drezhilmanju@gmail.com"
+    },
+    {
+      "employee_id": "E100011",
+      "date_of_joining": "25-10-2025",
+      "full_name": "Lavanya Prakashrao",
+      "job_title": "HR / Admin",
+      "phone_number": "9092842788",
+      "email_id": "lavyaa@gmail.com"
+    },
+    {
+      "employee_id": "E100012",
+      "date_of_joining": "02-02-2026",
+      "full_name": "Sreenath S",
+      "job_title": "Software Engineer",
+      "phone_number": "9944625359",
+      "email_id": "sreenaths23032001@gmail.com"
+    },
+    {
+      "employee_id": "E100013",
+      "date_of_joining": "09-03-2026",
+      "full_name": "Shiyam A",
+      "job_title": "Software Analyst",
+      "phone_number": "9597720019",
+      "email_id": "shiyamshiyam964@gmail.com"
+    },
+    {
+      "employee_id": "E100014",
+      "date_of_joining": "11-03-2026",
+      "full_name": "Dhivya V",
+      "job_title": "Software Analyst",
+      "phone_number": "9043939001",
+      "email_id": "dhivyamoorthy2004@gmail.com"
+    },
+    {
+      "employee_id": "E100015",
+      "date_of_joining": "16-04-2026",
+      "full_name": "Sushmitha R",
+      "job_title": "Junior Software Analyst",
+      "phone_number": "9597673499",
+      "email_id": "sushmitharaja05@gmail.com"
+    },
+    {
+      "employee_id": "E100016",
+      "date_of_joining": "16-04-2026",
+      "full_name": "Vijayakrishna R",
+      "job_title": "Software Analyst",
+      "phone_number": "9840948151",
+      "email_id": "vijayakrishna.rofficial@gmail.com"
+    }
+  ]
+}

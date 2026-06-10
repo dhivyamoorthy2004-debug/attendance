@@ -1,0 +1,68 @@
+.app {
+  display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+  position: fixed;
+  top: 11%;
+  left: 0;
+  height: 100vh;
+
+  background: #071633;
+  color: white;
+
+  width: 220px;
+  transition: width 0.3s ease;
+
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+
+  overflow: visible;
+  z-index: 999;
+}
+
+/* CLOSED STATE */
+.sidebar.closed {
+  width: 50px;
+}
+
+/* MENU */
+.menu {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* HIDE TEXT WHEN CLOSED */
+.sidebar.closed .text {
+  display: none;
+}
+
+/* CENTER ICON WHEN CLOSED */
+.sidebar.closed .item {
+  justify-content: center;
+}
+
+/* CONTENT SHIFT */
+.content {
+  margin-left: 220px;
+  padding: 20px;
+  transition: margin-left 0.3s ease;
+}
+
+/* SHIFT WHEN CLOSED */
+.app.closed .content {
+  margin-left: 50px;
+}
