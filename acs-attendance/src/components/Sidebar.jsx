@@ -1,12 +1,13 @@
+import { NavLink } from "react-router-dom";
 import { useState } from "react";
 import "./Sidebar.css";
 
-function App() {
+function Sidebar() {
   const [isOpen, setIsOpen] = useState(true);
 
   return (
     <div className="app">
-      <div className={`sidebar ${isOpen ? "open" : "closed"}`}>
+      <aside className={`sidebar ${isOpen ? "open" : "closed"}`}>
         <div className="sidebar-header">
           <button onClick={() => setIsOpen(!isOpen)}>
             ☰
@@ -15,19 +16,24 @@ function App() {
 
         {isOpen && (
           <ul>
-            <li>Dashboard</li>
-            <li>Employees</li>
-            <li>Attendance</li>
-            <li>Reports</li>
+            <li>
+              <NavLink to = "/">Dashboard</NavLink>
+            </li>
+            <li>
+              <NavLink to = "/employees">Employees</NavLink>
+            </li>
+            <li>
+              <NavLink to = "/attendance">Attendance</NavLink>
+            </li>
+            <li>
+              <NavLink to = "/reports">Reports</NavLink>
+            </li>
           </ul>
         )}
-      </div>
-
-      <main className="content">
-        
-      </main>
-    </div>
+      </aside>
+        <main className="content"></main>
+        </div>
   );
 }
 
-export default App;
+export default Sidebar;

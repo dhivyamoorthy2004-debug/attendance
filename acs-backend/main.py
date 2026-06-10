@@ -142,5 +142,4 @@ def get_attendance(db: Session = Depends(get_db)):
     return db.query(models.AttendanceSummary).all()
 @app.get("/employees")
 def get_employees(db: Session = Depends(get_db)):
-    """Endpoint to retrieve all employees."""
     return db.query(models.Employee).all()

@@ -6,7 +6,6 @@
 //   2. Uncomment the real fetch blocks and delete the mock fallbacks.
 // ─────────────────────────────────────────────────────────────────────────────
 
-import { DAILY_LOGS, MONTHLY_DATA } from "../data/mockData";
 
 const BASE_URL = import.meta.env.VITE_API_BASE_URL;
 

@@ -1,13 +1,14 @@
 .app {
-  display: flex;
+  min-height: 100vh;
+
 }
 
 /* SIDEBAR */
 .sidebar {
   position: fixed;
-  top: 11%;
+  top: 60px;
   left: 0;
-  height: 100vh;
+  height: calc(100vh - 60px);
 
   background: #071633;
   color: white;
@@ -19,7 +20,7 @@
   flex-direction: column;
   padding: 10px;
 
-  overflow: visible;
+  overflow: hidden;
   z-index: 999;
 }
 
@@ -57,12 +58,36 @@
 
 /* CONTENT SHIFT */
 .content {
-  margin-left: 220px;
-  padding: 20px;
-  transition: margin-left 0.3s ease;
+  flex: 1;
+  margin-left: 220px; 
+  padding: 8px;
+  transition:margin-left 0.3s ease;
+  margin-top: 60px;
+  width: calc(100% - 220px);
+
 }
 
 /* SHIFT WHEN CLOSED */
-.app.closed .content {
+.sidebar.closed .content {
   margin-left: 50px;
+}
+@media (max-width: 768px) {
+  .sidebar {
+    width: 200px;
+  }
+
+  .sidebar.closed {
+    width: 0;
+    padding: 0;
+  }
+
+  .content {
+    margin-left: 50px;
+    padding: 20px;
+    width: calc(100% - 50px);
+  }
+
+  .app.closed .content {
+    margin-left: 0;
+  }
 }
